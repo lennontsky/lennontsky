@@ -5,7 +5,7 @@
   <p>🇧🇷 Português (BR) | <a href="./README.en.md">🇺🇸 English</a></p>
 </div>
 
-Engenheira de software back-end (8+ anos) e javeira em recuperação. No trabalho, planejo e desenvolvo software que conversa com um pouco de tudo — de front-ends em React/React Native e apps em Unity até data lakes e serviços de terceiros — além de garantir que tudo isso continue de pé em produção.
+Engenheira de software back-end (10+ anos) e javeira em recuperação. No trabalho, planejo e desenvolvo software que conversa com um pouco de tudo — de front-ends em React/React Native e apps em Unity até data lakes e serviços de terceiros — além de garantir que tudo isso continue de pé em produção.
 
 No tempo livre, gosto de construir ferramentas self-hosted para resolver problemas reais da minha casa — de lembrar de tomar remédio e regar plantas até organizar tablaturas de guitarra e monitorar meu homelab.
 
@@ -19,7 +19,7 @@ No tempo livre, gosto de construir ferramentas self-hosted para resolver problem
 
 ### Com o que costumo trabalhar
 
-- **Linguagens:** Java, Kotlin, TypeScript/Node.js, Python, SQL, Bash
+- **Linguagens:** Java, Kotlin, TypeScript/Node.js, Python, SQL, Bash, C/C++, Shell
 - **Infra & Dados:** AWS, GCP, Docker, Kubernetes, PostgreSQL, BigQuery, Kafka, Datadog
 
 ---
