@@ -12,7 +12,7 @@ Sou engenheira back-end sênior, arquiteta de software, co-founder da [C&S Solu�
 - **Arquitetura & Integrações:** APIs, BFFs e microsserviços (Node.js/TypeScript, Fastify, DDD, Kafka) integrando apps web, mobile, Unity e serviços externos.
 - **Dados & Cloud:** Data Lakes do zero (Python, BigQuery em arquitetura Medallion), bancos relacionais (PostgreSQL) e operação em GCP e AWS com foco em observabilidade (Datadog, CloudWatch).
 - **Alta escala & liderança técnica:** bagagem em sistemas críticos de pagamentos (PIX na casa de **7–8 bi req/mês**), liderança de squads (Tech Lead), modernização de legados e ensino de DDD (FIAP).
-- **Self-hosted & local-first:** no tempo livre, construo ferramentas abertas para rodar no meu homelab (observabilidade via Discord, OCR local, finanças e rotina familiar) — os projetos públicos estão fixados logo abaixo.
+- **Self-hosted & local-first:** no tempo livre, construo ferramentas para rodar no meu homelab — observabilidade e servidor de Palworld sob demanda via Discord, OCR local de comprovantes, finanças e rotina familiar — os projetos públicos estão fixados logo abaixo.
 
 ### Stack principal
 

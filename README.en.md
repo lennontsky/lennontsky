@@ -12,7 +12,7 @@ I'm a Senior Back-end Engineer, Software Architect, co-founder at [C&S Soluçõe
 - **Architecture & Integrations:** APIs, BFFs, and microservices (Node.js/TypeScript, Fastify, DDD, Kafka) connecting web, mobile, Unity, and external services.
 - **Data & Cloud:** Greenfield Data Lakes (Python, BigQuery with Medallion Architecture), relational databases (PostgreSQL), and cloud operations on GCP & AWS with strong observability (Datadog, CloudWatch).
 - **High scale & technical leadership:** Experience in mission-critical payment systems (PIX APIs handling **7–8B requests/month**), squad leadership (Tech Lead), legacy modernization, and teaching DDD (FIAP).
-- **Self-hosted & local-first:** Outside work, I build open, privacy-first tools for my homelab (Discord observability, local OCR, personal/business finance, and family routines) — public projects are pinned right below.
+- **Self-hosted & local-first:** Outside work, I build self-hosted tools for my homelab — Discord observability, on-demand Palworld server orchestration, local receipt OCR, personal/business finance, and family routines — public projects are pinned right below.
 
 ### Core stack
 

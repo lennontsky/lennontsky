@@ -12,7 +12,7 @@ Je suis ingénieure back-end senior, architecte logiciel, co-fondatrice de [C&S 
 - **Architecture & Intégrations :** API, BFF et microservices (Node.js/TypeScript, Fastify, DDD, Kafka) reliant web, mobile, Unity et services externes.
 - **Données & Cloud :** Data Lakes bâtis de zéro (Python, BigQuery en architecture Medallion), bases relationnelles (PostgreSQL) et exploitation sur GCP & AWS avec un fort accent sur l'observabilité (Datadog, CloudWatch).
 - **Haute échelle & leadership technique :** expérience sur des systèmes de paiement critiques (API PIX traitant **7–8 milliards de requêtes/mois**), leadership technique de squads (Tech Lead), modernisation de systèmes legacy et enseignement du DDD (FIAP).
-- **Self-hosted & local-first :** sur mon temps libre, je conçois des outils ouverts et locaux pour mon homelab (observabilité via Discord, OCR local, finances personnelles/pro et quotidien familial) — mes dépôts publics sont épinglés juste en dessous.
+- **Self-hosted & local-first :** sur mon temps libre, je conçois des outils self-hosted pour mon homelab — observabilité et orchestration d'un serveur Palworld à la demande via Discord, OCR local de reçus, finances personnelles/pro et quotidien familial — les dépôts publics sont épinglés juste en dessous.
 
 ### Stack principale
 
