@@ -1,29 +1,31 @@
-# Hi, I'm Clara Anna 👋
+# Olá, eu sou Clara Anna 👋
 
-*Friends call me **Lennon**.*
+**🇧🇷 Português (BR)** | [🇺🇸 English](README.en.md)
 
-**Senior Backend Engineer & Software Architect** with **8+ years of experience** building high-scale distributed systems, developer tooling, data pipelines, and cloud infrastructure—including backend integrations for **Unity** apps and games.
+*Meus amigos me chamam de **Lennon**.*
 
-### What I Focus On
-- **Scalable Backend & Distributed Systems:** Resilient APIs, event-driven microservices, domain decomposition, and fault-tolerant third-party integrations.
-- **Automation, CI/CD & Observability:** Dockerized multi-environment deployments, GitHub Actions pipelines, self-hosted monitoring/alerting, and production observability (**Datadog**).
-- **Cloud, Data & Game Ecosystem:** Production workloads on **AWS** and **GCP**, analytical pipelines with **BigQuery**, relational/NoSQL modeling, and backend services supporting **Unity** clients.
+**Engenheira de Software Sênior & Arquiteta** com **8+ anos de experiência** projetando sistemas distribuídos de alta escala, ferramentas internas, pipelines de dados e infraestrutura em nuvem — incluindo integrações backend para apps e jogos em **Unity**.
 
-### Core Stack
-- **Languages:** Java · Kotlin · TypeScript / Node.js · Python · SQL · Bash
+### Foco Principal
+- **Backend Escalável & Sistemas Distribuídos:** APIs resilientes, microsserviços orientados a eventos, decomposição de domínios e integrações tolerantes a falhas.
+- **Automação, CI/CD & Observabilidade:** Deploys dockerizados multi-ambiente, pipelines em GitHub Actions, monitoramento/alertas self-hosted e observabilidade em produção (**Datadog**).
+- **Cloud, Dados & Ecossistema de Jogos:** Workloads em produção na **AWS** e **GCP**, pipelines analíticos no **BigQuery**, modelagem relacional/NoSQL e serviços backend para clientes **Unity**.
+
+### Stack Principal
+- **Linguagens:** Java · Kotlin · TypeScript / Node.js · Python · SQL · Bash
 - **Cloud & Infra:** AWS · GCP · Docker · Kubernetes · GitHub Actions (CI/CD)
-- **Data & Messaging:** PostgreSQL · MySQL · BigQuery · Apache Kafka · Drizzle ORM · Flyway
-- **Observability & Integration:** Datadog · OpenAPI / Swagger · Unity Backend Integrations
+- **Dados & Mensageria:** PostgreSQL · MySQL · BigQuery · Apache Kafka · Drizzle ORM · Flyway
+- **Observabilidade & Integração:** Datadog · OpenAPI / Swagger · Integrações Backend com Unity
 
-### Featured Projects
-| Project | Stack | Highlights |
+### Projetos em Destaque
+| Projeto | Stack | Destaques |
 | :--- | :--- | :--- |
-| **[health-tracker](https://github.com/lennontsky/health-tracker)** | TypeScript · Fastify · PostgreSQL 17 · Docker · GitHub Actions | Local-first monorepo with 4 CI/CD workflows, multi-env Docker (dev/staging/prod), SQLite→Postgres ETL, ADRs, backup/restore scripts, and 120 test files. |
-| **[homelab-bot](https://github.com/lennontsky/homelab-bot)** | TypeScript · Discord.js · Docker · Vitest | Read-only Discord observability bot monitoring Docker containers (via socket proxy), host metrics, heartbeats, backup logs, hysteresis alerts, and local OCR automation. |
-| **[finance-tracker](https://github.com/lennontsky/finance-tracker)** | TypeScript · Fastify 5 · Drizzle ORM · PostgreSQL 17 · Docker | Personal & business finance service extracted from `health-tracker` and integrated with `homelab-bot` over private Docker networking (`homelab_net`). |
-| **[vehicles-api](https://github.com/lennontsky/vehicles-api)** | Java 17 · Spring Boot 3 · Flyway · OpenAPI · Docker | Resilient REST API featuring layered architecture, Flyway migrations, automatic external-API fallback, Swagger docs, non-root Docker setup, and JUnit tests. |
-| **[tab-finder](https://github.com/lennontsky/tab-finder)** | TypeScript · Fastify 5 · JSON Schema · Vitest | Local-first workflow tool with parallel multi-provider scraping (`Promise.allSettled`), JSON Schema validation, SSRF/path-traversal hardening, and cross-platform OS integration. |
+| **[health-tracker](https://github.com/lennontsky/health-tracker)** | TypeScript · Fastify · PostgreSQL 17 · Docker · GitHub Actions | Monorepo local-first com 4 workflows de CI/CD, Docker multi-ambiente (dev/staging/prod), ETL SQLite→Postgres, ADRs, scripts de backup/restore e 120 arquivos de teste. |
+| **[homelab-bot](https://github.com/lennontsky/homelab-bot)** | TypeScript · Discord.js · Docker · Vitest | Bot Discord de observabilidade somente leitura monitorando containers Docker (via socket proxy), métricas do host, heartbeats, logs de backup, alertas com histerese e OCR local. |
+| **[finance-tracker](https://github.com/lennontsky/finance-tracker)** | TypeScript · Fastify 5 · Drizzle ORM · PostgreSQL 17 · Docker | Serviço financeiro pessoal (PF) e empresarial (PJ) extraído do `health-tracker` e integrado ao `homelab-bot` via rede Docker privada (`homelab_net`). |
+| **[vehicles-api](https://github.com/lennontsky/vehicles-api)** | Java 17 · Spring Boot 3 · Flyway · OpenAPI · Docker | API REST resiliente com arquitetura em camadas, migrations Flyway, fallback automático em API externa, Swagger/OpenAPI, Docker non-root e testes JUnit. |
+| **[tab-finder](https://github.com/lennontsky/tab-finder)** | TypeScript · Fastify 5 · JSON Schema · Vitest | Ferramenta local-first com scraping paralelo multi-provider (`Promise.allSettled`), contratos JSON Schema, hardening SSRF/path-traversal e integração cross-platform com o SO. |
 
-> *Most of my high-scale production work (microservices, Kafka, AWS/GCP, Datadog, BigQuery, and Unity integrations) lives in private enterprise repositories—happy to walk through architecture decisions and trade-offs in interviews.*
+> *Grande parte do meu trabalho em produção de alta escala (microsserviços, Kafka, AWS/GCP, Datadog, BigQuery e integrações com Unity) está em repositórios privados corporativos — fico à disposição para detalhar decisões arquiteturais e trade-offs em entrevistas.*
 
-📫 **Connect:** [LinkedIn](https://www.linkedin.com/in/cannamiranda/)
+📫 **Contato:** [LinkedIn](https://www.linkedin.com/in/cannamiranda/)
