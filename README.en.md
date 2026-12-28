@@ -5,9 +5,7 @@
   <p><a href="./README.md" title="Português (Brasil)"><img src="assets/flags/br.svg" alt="Português (Brasil)" width="26" /></a> &nbsp; <a href="#" title="English (US)"><img src="assets/flags/us.svg" alt="English (US)" width="26" /></a> &nbsp; <a href="./README.fr.md" title="Français (France)"><img src="assets/flags/fr.svg" alt="Français (France)" width="26" /></a></p>
 </div>
 
-**Senior Back-end Engineer & Software Architect (10+ years)** — co-founder at [C&S Soluções](https://cssolucoes.net) and *recovering Java dev*.
-
-I design and build production architectures, integrations, and data pipelines — from Node.js/TypeScript BFFs connecting Unity, React Native, web apps, and third-party services to greenfield Data Lakes and high-scale critical systems.
+I'm a Senior Back-end Engineer, Software Architect, co-founder at [C&S Soluções](https://cssolucoes.net), and *recovering Java dev*. For over 10 years, I've been building and running production systems — from Node.js/TypeScript BFFs connecting Unity, React Native, web apps, and third-party services to greenfield Data Lakes and high-scale critical systems.
 
 ### What I focus on
 

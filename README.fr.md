@@ -5,9 +5,7 @@
   <p><a href="./README.md" title="Português (Brasil)"><img src="assets/flags/br.svg" alt="Português (Brasil)" width="26" /></a> &nbsp; <a href="./README.en.md" title="English (US)"><img src="assets/flags/us.svg" alt="English (US)" width="26" /></a> &nbsp; <a href="#" title="Français (France)"><img src="assets/flags/fr.svg" alt="Français (France)" width="26" /></a></p>
 </div>
 
-**Ingénieure Back-end Senior & Architecte Logiciel (10+ ans)** — co-fondatrice de [C&S Soluções](https://cssolucoes.net) et *développeuse Java en voie de guérison*.
-
-Je conçois et développe des architectures, intégrations et pipelines de données en production — des BFF Node.js/TypeScript reliant Unity, React Native, apps web et services tiers jusqu'aux Data Lakes bâtis de zéro et aux systèmes critiques à grande échelle.
+Je suis ingénieure back-end senior, architecte logiciel, co-fondatrice de [C&S Soluções](https://cssolucoes.net) et *développeuse Java en voie de guérison*. Depuis plus de 10 ans, je conçois et fais tourner des systèmes en production — des BFF Node.js/TypeScript reliant Unity, React Native, apps web et services tiers jusqu'aux Data Lakes bâtis de zéro et aux systèmes critiques à grande échelle.
 
 ### Ce sur quoi je travaille
 

@@ -5,9 +5,7 @@
   <p><a href="#" title="Português (Brasil)"><img src="assets/flags/br.svg" alt="Português (Brasil)" width="26" /></a> &nbsp; <a href="./README.en.md" title="English (US)"><img src="assets/flags/us.svg" alt="English (US)" width="26" /></a> &nbsp; <a href="./README.fr.md" title="Français (France)"><img src="assets/flags/fr.svg" alt="Français (France)" width="26" /></a></p>
 </div>
 
-**Engenheira Back-end Sênior & Arquiteta de Software (10+ anos)** — co-founder da [C&S Soluções](https://cssolucoes.net) e *javeira em recuperação*.
-
-Atuo desenhando arquiteturas, integrações e pipelines de dados em produção — de BFFs em Node.js/TypeScript conectando Unity, React Native, web e serviços de terceiros até Data Lakes do zero e sistemas críticos em alta escala.
+Sou engenheira back-end sênior, arquiteta de software, co-founder da [C&S Soluções](https://cssolucoes.net) e *javeira em recuperação*. Há mais de 10 anos construo e mantenho sistemas em produção — de BFFs em Node.js/TypeScript conectando Unity, React Native, web e serviços de terceiros até Data Lakes do zero e sistemas críticos em alta escala.
 
 ### O que costumo entregar
 
