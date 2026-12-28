@@ -2,11 +2,13 @@
   <img src="assets/profile.png" alt="Clara Anna (Lennon)" width="170" />
 </p>
 
-# Olá, eu sou Clara Anna 👋
+<h1 align="center">Olá, eu sou Clara Anna 👋</h1>
 
-**🇧🇷 Português (BR)** | [🇺🇸 English](README.en.md)
-
-*Meus amigos me chamam de **Lennon**.*
+<p align="center">
+  <em>Meus amigos me chamam de <strong>Lennon</strong>.</em><br />
+  <br />
+  <strong>🇧🇷 Português (BR)</strong> | <a href="README.en.md">🇺🇸 English</a>
+</p>
 
 **Engenheira de Software Sênior & Arquiteta** com **8+ anos de experiência** projetando sistemas distribuídos de alta escala, ferramentas internas, pipelines de dados e infraestrutura em nuvem — incluindo integrações backend para apps e jogos em **Unity**.
 

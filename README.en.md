@@ -2,11 +2,13 @@
   <img src="assets/profile.png" alt="Clara Anna (Lennon)" width="170" />
 </p>
 
-# Hi, I'm Clara Anna 👋
+<h1 align="center">Hi, I'm Clara Anna 👋</h1>
 
-[🇧🇷 Português (BR)](README.md) | **🇺🇸 English**
-
-*Friends call me **Lennon**.*
+<p align="center">
+  <em>Friends call me <strong>Lennon</strong>.</em><br />
+  <br />
+  <a href="README.md">🇧🇷 Português (BR)</a> | <strong>🇺🇸 English</strong>
+</p>
 
 **Senior Backend Engineer & Software Architect** with **8+ years of experience** building high-scale distributed systems, developer tooling, data pipelines, and cloud infrastructure—including backend integrations for **Unity** apps and games.
 
