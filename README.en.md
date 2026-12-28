@@ -1,29 +1,30 @@
 <div align="center">
-  <img src="assets/profile.png" alt="Clara Anna (Lennon)" width="220" />
+  <img src="assets/profile.png" alt="Clara Anna (Lennon)" width="160" />
   <h1>Hi, I'm Clara 👋</h1>
   <p><em>My friends call me Lennon.</em></p>
-  <p><a href="./README.md">🇧🇷 Português (BR)</a> | 🇺🇸 English</p>
+  <p><a href="./README.md" title="Português (Brasil)"><img src="assets/flags/br.svg" alt="Português (Brasil)" width="26" /></a> &nbsp; <a href="#" title="English (US)"><img src="assets/flags/us.svg" alt="English (US)" width="26" /></a> &nbsp; <a href="./README.fr.md" title="Français (France)"><img src="assets/flags/fr.svg" alt="Français (France)" width="26" /></a></p>
 </div>
 
-Senior back-end engineer (8+ years) and recovering Java dev. At work, I design and build software that connects a bit of everything — from React/React Native front-ends and Unity apps to data lakes and third-party services — while keeping production from catching fire.
+**Senior Back-end Engineer & Software Architect (10+ years)** — co-founder at [C&S Soluções](https://cssolucoes.net) and *recovering Java dev*.
 
-In my free time, I build self-hosted tools to solve real problems at home — from tracking meds and watering plants to organizing guitar tabs and monitoring my homelab.
+I design and build production architectures, integrations, and data pipelines — from Node.js/TypeScript BFFs connecting Unity, React Native, web apps, and third-party services to greenfield Data Lakes and high-scale critical systems.
 
-### What you'll find here
+### What I focus on
 
-- **[health-tracker](https://github.com/lennontsky/health-tracker)** — Self-hosted family app for meds, habits, appointments, and plants without selling your data. *(TypeScript, Fastify, PostgreSQL, Docker, GitHub Actions)*
-- **[finance-tracker](https://github.com/lennontsky/finance-tracker)** — Local-first personal & business finance manager extracted from `health-tracker`. *(TypeScript, Fastify, Drizzle, PostgreSQL, React)*
-- **[homelab-bot](https://github.com/lennontsky/homelab-bot)** — Read-only Discord bot to keep an eye on my Docker containers, backups, and homelab alerts. *(TypeScript, Discord.js, Docker, Vitest)*
-- **[tab-finder](https://github.com/lennontsky/tab-finder)** — Local web tool to search, download, and organize Guitar Pro (`.gp*`) tabs integrated with TuxGuitar. *(TypeScript, Fastify)*
-- **[vehicles-api](https://github.com/lennontsky/vehicles-api)** — Java/Spring Boot REST API with Flyway migrations, layered tests, and external API fallback. *(Java 17, Spring Boot 3, Docker)*
+- **Architecture & Integrations:** APIs, BFFs, and microservices (Node.js/TypeScript, Fastify, DDD, Kafka) connecting web, mobile, Unity, and external services.
+- **Data & Cloud:** Greenfield Data Lakes (Python, BigQuery with Medallion Architecture), relational databases (PostgreSQL), and cloud operations on GCP & AWS with strong observability (Datadog, CloudWatch).
+- **High scale & technical leadership:** Experience in mission-critical payment systems (PIX APIs handling **7–8B requests/month**), squad leadership (Tech Lead), legacy modernization, and teaching DDD (FIAP).
+- **Self-hosted & local-first:** Outside work, I build open, privacy-first tools for my homelab (Discord observability, local OCR, personal/business finance, and family routines) — public projects are pinned right below.
 
-### Usually working with
+### Core stack
 
-- **Languages:** Java, Kotlin, TypeScript/Node.js, Python, SQL, Bash
-- **Infra & Data:** AWS, GCP, Docker, Kubernetes, PostgreSQL, BigQuery, Kafka, Datadog
+- **Current focus:** TypeScript / Node.js, Python, SQL, Bash
+- **Architecture & Data:** Fastify, Microservices, BFFs, DDD, Kafka, PostgreSQL, BigQuery
+- **Cloud & Infra:** GCP, AWS, Docker, Kubernetes, GitHub Actions, Datadog, Linux
+- **Background:** Java (Spring Boot), Kotlin, C/C++
 
 ---
 
-<sub>Most of my day-job work (high-scale microservices, cloud, and data pipelines) lives in private repos.</sub>
+<sub>Most of my professional production work (high-scale systems, cloud, and data) lives in private repositories.</sub>
 
-📫 [LinkedIn](https://linkedin.com/in/cannamiranda)
+🌐 [C&S Soluções](https://cssolucoes.net) · 📫 [LinkedIn](https://linkedin.com/in/cannamiranda)

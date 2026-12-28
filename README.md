@@ -1,29 +1,30 @@
 <div align="center">
-  <img src="assets/profile.png" alt="Clara Anna (Lennon)" width="220" />
+  <img src="assets/profile.png" alt="Clara Anna (Lennon)" width="160" />
   <h1>Oi, eu sou a Clara 👋</h1>
   <p><em>Meus amigos me chamam de Lennon.</em></p>
-  <p>🇧🇷 Português (BR) | <a href="./README.en.md">🇺🇸 English</a></p>
+  <p><a href="#" title="Português (Brasil)"><img src="assets/flags/br.svg" alt="Português (Brasil)" width="26" /></a> &nbsp; <a href="./README.en.md" title="English (US)"><img src="assets/flags/us.svg" alt="English (US)" width="26" /></a> &nbsp; <a href="./README.fr.md" title="Français (France)"><img src="assets/flags/fr.svg" alt="Français (France)" width="26" /></a></p>
 </div>
 
-Engenheira de software back-end (10+ anos) e javeira em recuperação. No trabalho, planejo e desenvolvo software que conversa com um pouco de tudo — de front-ends em React/React Native e apps em Unity até data lakes e serviços de terceiros — além de garantir que tudo isso continue de pé em produção.
+**Engenheira Back-end Sênior & Arquiteta de Software (10+ anos)** — co-founder da [C&S Soluções](https://cssolucoes.net) e *javeira em recuperação*.
 
-No tempo livre, gosto de construir ferramentas self-hosted para resolver problemas reais da minha casa — de lembrar de tomar remédio e regar plantas até organizar tablaturas de guitarra e monitorar meu homelab.
+Atuo desenhando arquiteturas, integrações e pipelines de dados em produção — de BFFs em Node.js/TypeScript conectando Unity, React Native, web e serviços de terceiros até Data Lakes do zero e sistemas críticos em alta escala.
 
-### Por aqui você vai encontrar
+### O que costumo entregar
 
-- **[health-tracker](https://github.com/lennontsky/health-tracker)** — App familiar self-hosted para cuidar de remédios, hábitos, consultas e plantas sem vender seus dados. *(TypeScript, Fastify, PostgreSQL, Docker, GitHub Actions)*
-- **[finance-tracker](https://github.com/lennontsky/finance-tracker)** — Gestor financeiro pessoal e PJ 100% local-first que nasceu dentro do `health-tracker` e ganhou vida própria. *(TypeScript, Fastify, Drizzle, PostgreSQL, React)*
-- **[homelab-bot](https://github.com/lennontsky/homelab-bot)** — Bot de Discord para vigiar meus containers, checar backups e me avisar quando algo cai no homelab. *(TypeScript, Discord.js, Docker, Vitest)*
-- **[tab-finder](https://github.com/lennontsky/tab-finder)** — Ferramenta local para buscar, baixar e organizar tablaturas Guitar Pro (`.gp*`) integrada ao TuxGuitar. *(TypeScript, Fastify)*
-- **[vehicles-api](https://github.com/lennontsky/vehicles-api)** — API REST em Java/Spring Boot com Flyway, testes e fallback automático para API externa. *(Java 17, Spring Boot 3, Docker)*
+- **Arquitetura & Integrações:** APIs, BFFs e microsserviços (Node.js/TypeScript, Fastify, DDD, Kafka) integrando apps web, mobile, Unity e serviços externos.
+- **Dados & Cloud:** Data Lakes do zero (Python, BigQuery em arquitetura Medallion), bancos relacionais (PostgreSQL) e operação em GCP e AWS com foco em observabilidade (Datadog, CloudWatch).
+- **Alta escala & liderança técnica:** bagagem em sistemas críticos de pagamentos (PIX na casa de **7–8 bi req/mês**), liderança de squads (Tech Lead), modernização de legados e ensino de DDD (FIAP).
+- **Self-hosted & local-first:** no tempo livre, construo ferramentas abertas para rodar no meu homelab (observabilidade via Discord, OCR local, finanças e rotina familiar) — os projetos públicos estão fixados logo abaixo.
 
-### Com o que costumo trabalhar
+### Stack principal
 
-- **Linguagens:** Java, Kotlin, TypeScript/Node.js, Python, SQL, Bash, C/C++, Shell
-- **Infra & Dados:** AWS, GCP, Docker, Kubernetes, PostgreSQL, BigQuery, Kafka, Datadog
+- **Foco atual:** TypeScript / Node.js, Python, SQL, Bash
+- **Arquitetura & Dados:** Fastify, Microsserviços, BFFs, DDD, Kafka, PostgreSQL, BigQuery
+- **Cloud & Infra:** GCP, AWS, Docker, Kubernetes, GitHub Actions, Datadog, Linux
+- **Background:** Java (Spring Boot), Kotlin, C/C++
 
 ---
 
-<sub>Grande parte do que faço profissionalmente (microsserviços em escala, cloud e dados) está em repositórios privados.</sub>
+<sub>Grande parte do que faço profissionalmente (sistemas em escala, cloud e dados) está em repositórios privados.</sub>
 
-📫 [LinkedIn](https://linkedin.com/in/cannamiranda)
+🌐 [C&S Soluções](https://cssolucoes.net) · 📫 [LinkedIn](https://linkedin.com/in/cannamiranda)
