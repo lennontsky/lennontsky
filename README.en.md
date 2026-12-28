@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile.png" alt="Clara Anna (Lennon)" width="170" />
+  <img src="assets/profile.png" alt="Clara Anna (Lennon)" width="220" />
 </p>
 
 <h1 align="center">Hi, I'm Clara Anna 👋</h1>
