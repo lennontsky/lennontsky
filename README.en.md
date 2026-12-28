@@ -1,37 +1,29 @@
-<p align="center">
+<div align="center">
   <img src="assets/profile.png" alt="Clara Anna (Lennon)" width="220" />
-</p>
+  <h1>Hi, I'm Clara 👋</h1>
+  <p><em>My friends call me Lennon.</em></p>
+  <p><a href="./README.md">🇧🇷 Português (BR)</a> | 🇺🇸 English</p>
+</div>
 
-<h1 align="center">Hi, I'm Clara Anna 👋</h1>
+Senior back-end engineer (8+ years) and recovering Java dev. At work, I design and build software that connects a bit of everything — from React/React Native front-ends and Unity apps to data lakes and third-party services — while keeping production from catching fire.
 
-<p align="center">
-  <em>Friends call me <strong>Lennon</strong>.</em><br />
-  <br />
-  <a href="README.md">🇧🇷 Português (BR)</a> | <strong>🇺🇸 English</strong>
-</p>
+In my free time, I build self-hosted tools to solve real problems at home — from tracking meds and watering plants to organizing guitar tabs and monitoring my homelab.
 
-**Senior Backend Engineer & Software Architect** with **8+ years of experience** building high-scale distributed systems, developer tooling, data pipelines, and cloud infrastructure—including backend integrations for **Unity** apps and games.
+### What you'll find here
 
-### What I Focus On
-- **Scalable Backend & Distributed Systems:** Resilient APIs, event-driven microservices, domain decomposition, and fault-tolerant third-party integrations.
-- **Automation, CI/CD & Observability:** Dockerized multi-environment deployments, GitHub Actions pipelines, self-hosted monitoring/alerting, and production observability (**Datadog**).
-- **Cloud, Data & Game Ecosystem:** Production workloads on **AWS** and **GCP**, analytical pipelines with **BigQuery**, relational/NoSQL modeling, and backend services supporting **Unity** clients.
+- **[health-tracker](https://github.com/lennontsky/health-tracker)** — Self-hosted family app for meds, habits, appointments, and plants without selling your data. *(TypeScript, Fastify, PostgreSQL, Docker, GitHub Actions)*
+- **[finance-tracker](https://github.com/lennontsky/finance-tracker)** — Local-first personal & business finance manager extracted from `health-tracker`. *(TypeScript, Fastify, Drizzle, PostgreSQL, React)*
+- **[homelab-bot](https://github.com/lennontsky/homelab-bot)** — Read-only Discord bot to keep an eye on my Docker containers, backups, and homelab alerts. *(TypeScript, Discord.js, Docker, Vitest)*
+- **[tab-finder](https://github.com/lennontsky/tab-finder)** — Local web tool to search, download, and organize Guitar Pro (`.gp*`) tabs integrated with TuxGuitar. *(TypeScript, Fastify)*
+- **[vehicles-api](https://github.com/lennontsky/vehicles-api)** — Java/Spring Boot REST API with Flyway migrations, layered tests, and external API fallback. *(Java 17, Spring Boot 3, Docker)*
 
-### Core Stack
-- **Languages:** Java · Kotlin · TypeScript / Node.js · Python · SQL · Bash
-- **Cloud & Infra:** AWS · GCP · Docker · Kubernetes · GitHub Actions (CI/CD)
-- **Data & Messaging:** PostgreSQL · MySQL · BigQuery · Apache Kafka · Drizzle ORM · Flyway
-- **Observability & Integration:** Datadog · OpenAPI / Swagger · Unity Backend Integrations
+### Usually working with
 
-### Featured Projects
-| Project | Stack | Highlights |
-| :--- | :--- | :--- |
-| **[health-tracker](https://github.com/lennontsky/health-tracker)** | TypeScript · Fastify · PostgreSQL 17 · Docker · GitHub Actions | Local-first monorepo with 4 CI/CD workflows, multi-env Docker (dev/staging/prod), SQLite→Postgres ETL, ADRs, backup/restore scripts, and 120 test files. |
-| **[homelab-bot](https://github.com/lennontsky/homelab-bot)** | TypeScript · Discord.js · Docker · Vitest | Read-only Discord observability bot monitoring Docker containers (via socket proxy), host metrics, heartbeats, backup logs, hysteresis alerts, and local OCR automation. |
-| **[finance-tracker](https://github.com/lennontsky/finance-tracker)** | TypeScript · Fastify 5 · Drizzle ORM · PostgreSQL 17 · Docker | Personal & business finance service extracted from `health-tracker` and integrated with `homelab-bot` over private Docker networking (`homelab_net`). |
-| **[vehicles-api](https://github.com/lennontsky/vehicles-api)** | Java 17 · Spring Boot 3 · Flyway · OpenAPI · Docker | Resilient REST API featuring layered architecture, Flyway migrations, automatic external-API fallback, Swagger docs, non-root Docker setup, and JUnit tests. |
-| **[tab-finder](https://github.com/lennontsky/tab-finder)** | TypeScript · Fastify 5 · JSON Schema · Vitest | Local-first workflow tool with parallel multi-provider scraping (`Promise.allSettled`), JSON Schema validation, SSRF/path-traversal hardening, and cross-platform OS integration. |
+- **Languages:** Java, Kotlin, TypeScript/Node.js, Python, SQL, Bash
+- **Infra & Data:** AWS, GCP, Docker, Kubernetes, PostgreSQL, BigQuery, Kafka, Datadog
 
-> *Most of my high-scale production work (microservices, Kafka, AWS/GCP, Datadog, BigQuery, and Unity integrations) lives in private enterprise repositories—happy to walk through architecture decisions and trade-offs in interviews.*
+---
 
-📫 **Connect:** [LinkedIn](https://www.linkedin.com/in/cannamiranda/)
+<sub>Most of my day-job work (high-scale microservices, cloud, and data pipelines) lives in private repos.</sub>
+
+📫 [LinkedIn](https://linkedin.com/in/cannamiranda)
