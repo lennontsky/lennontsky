@@ -1,4 +1,6 @@
-<img src="assets/profile.jpg" alt="Clara Anna (Lennon)" align="right" width="175" />
+<p align="center">
+  <img src="assets/profile.png" alt="Clara Anna (Lennon)" width="170" />
+</p>
 
 # Hi, I'm Clara Anna 👋
 
@@ -7,8 +9,6 @@
 *Friends call me **Lennon**.*
 
 **Senior Backend Engineer & Software Architect** with **8+ years of experience** building high-scale distributed systems, developer tooling, data pipelines, and cloud infrastructure—including backend integrations for **Unity** apps and games.
-
-<br clear="right" />
 
 ### What I Focus On
 - **Scalable Backend & Distributed Systems:** Resilient APIs, event-driven microservices, domain decomposition, and fault-tolerant third-party integrations.
