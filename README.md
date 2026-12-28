@@ -1,4 +1,6 @@
-# Hi, I'm Lennon 👋
+# Hi, I'm Clara Anna 👋
+
+*Friends call me **Lennon**.*
 
 **Senior Backend Engineer & Software Architect** with **8+ years of experience** building high-scale distributed systems, developer tooling, data pipelines, and cloud infrastructure—including backend integrations for **Unity** apps and games.
 
