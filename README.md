@@ -1,3 +1,5 @@
+<img src="assets/profile.jpg" alt="Clara Anna (Lennon)" align="right" width="175" />
+
 # Olá, eu sou Clara Anna 👋
 
 **🇧🇷 Português (BR)** | [🇺🇸 English](README.en.md)
@@ -5,6 +7,8 @@
 *Meus amigos me chamam de **Lennon**.*
 
 **Engenheira de Software Sênior & Arquiteta** com **8+ anos de experiência** projetando sistemas distribuídos de alta escala, ferramentas internas, pipelines de dados e infraestrutura em nuvem — incluindo integrações backend para apps e jogos em **Unity**.
+
+<br clear="right" />
 
 ### Foco Principal
 - **Backend Escalável & Sistemas Distribuídos:** APIs resilientes, microsserviços orientados a eventos, decomposição de domínios e integrações tolerantes a falhas.
